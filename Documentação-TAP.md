@@ -19,8 +19,6 @@ _Esse projeto está sendo desenvolvido para ser utilizado de forma efetiva e ass
 * _Diminuição de Preocupação para construção de um Portifólio do zero (90%)_
 * _Conclusão dos Prazos de forma assertiva (80%)_
 
----
-
 ## Descrição de Projeto e necessidades
 ### Necessidades
 * _O Projeto deve ser Aprovado de forma técnica sobre supervisão de um profissional mais experiente;_
@@ -31,6 +29,10 @@ _Esse projeto está sendo desenvolvido para ser utilizado de forma efetiva e ass
 *_A Aplicação tem como objetivo auxiliar a minha participação/integração dentro do mercado de trabalho. Me auxiliando em apresentar no mercado de trabalho._*
 
 ### Produto
+* __O site apresentará como conteúdo:__
+- *Descrição objetiva do profissional.*
+- *Mostrar as capacidades técnicas sobre o profissional*
+- *Apresentar projetos*
 
 ### Equipe do Projeto
 |Nome do Contribuinte| Posição | Nível de autoridade | Salário |
@@ -43,16 +45,26 @@ _Yuri Komuta_
 ### Stakeholders
 * _PO/Desenvolvedor: Guilherme Viana de Souza_ - **Influência:** _Alta_
 * _Patrocinador: Yuri_ - **Influência:** _Alta_
-*_Mercado de trabalho: Empregadores_* - **Influência:** _Alta_
+* _Mercado de trabalho: Empregadores_ - **Influência:** _Alta_
 
 ### Premissas
-*__*
+* _A aplicação deve trazer um âmbito profissional e personalizado sobre o profissional direcionado da aplicação;_*
+* _A aplicação deixará claro qualidades pontuais de profissionalismo do profissional em questão;_*
+* _A aplicação deverá ser atrativo para empregadores e patrocinadores;_*
+* _A aplicação deve ter sucesso de aprovação._*
 
 ### Restrições
-* _Prazo: 12 Horas_
-* _Prazo não ser atendido_
+* _Prazo: 6 Horas_
 
 ### Marcos
+|Marcos|Previsões|
+|---|---|
+|Aprovação da documentação TAP|23/10/2025|
+|Finalização do backlog/issues|23/10/2025|
+|Criação da landing page utilizando-me do conhecimento adquirido|31/10/25|
+|Aprovação da professora sobre o projeto|04/11/2025|
+|Verificação de pequenos erros sobre a aplicação|05/11/2025|
+|Publicação do portifólio|10/11/2025|
 
 ### Riscos
 |Descrição|Probabilidade|Impacto|Ações de mitigação|
@@ -63,3 +75,6 @@ _Yuri Komuta_
 |Problemas relacionados a configuração da aplicação| Médio| Médio| Utilização de exemplos como referência da internet. Codificação de forma retrocedida caso aja dificuldade na utilização das ferramentas CSS e HTML|
 
 ### Fluxo de Caixa
+|Cargo|Quantidade|Valor Hora|Custo Total|
+|---|---|---|---|
+|Desenvolvedor Junior|1|20R$|120R$|
