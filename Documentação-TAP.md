@@ -26,7 +26,7 @@ _Esse projeto está sendo desenvolvido para ser utilizado de forma efetiva e ass
 * _O Projeto deve ser assertivo e trazer resultados benéficos com resultados de 5% de melhora em entrevistas_;
 
 ### Descrição
-_A Aplicação tem como objetivo auxiliar_
+_A Aplicação tem como objetivo auxiliar a minha participação/integração dentro do mercado de trabalho._
 
 ### Produto
 
