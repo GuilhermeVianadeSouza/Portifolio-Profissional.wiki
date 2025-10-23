@@ -78,3 +78,6 @@ _Yuri Komuta_
 |Cargo|Quantidade|Valor Hora|Custo Total|
 |---|---|---|---|
 |Desenvolvedor Junior|1|20R$|120R$|
+
+**Reserva de contingência:**
+- *10%* = *40*
