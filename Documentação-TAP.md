@@ -6,6 +6,7 @@
 |Versão|Data|Autor|Descrição|
 |---|---|---|---|
 |1.0|16/10/2025|Guilherme Viana de Souza|Criação da documentação TAP para o projeto.|
+|1.1|23/10/2025|Guilherme Viana de Souza|Finalização da documentação TAP para o projeto|
 
 ### Objetivo do Projeto
 _Desenvolver um Portifólio Profissional para apresentação do mercado de trabalho apresentando projetos, competências e habilidades._
@@ -27,7 +28,7 @@ _Esse projeto está sendo desenvolvido para ser utilizado de forma efetiva e ass
 * _O Projeto deve ser assertivo e trazer resultados benéficos com resultados de 5% de melhora em entrevistas_;
 
 ### Descrição
-*_A Aplicação tem como objetivo auxiliar a minha participação/integração dentro do mercado de trabalho. Me auxiliando em_*
+*_A Aplicação tem como objetivo auxiliar a minha participação/integração dentro do mercado de trabalho. Me auxiliando em apresentar no mercado de trabalho._*
 
 ### Produto
 
