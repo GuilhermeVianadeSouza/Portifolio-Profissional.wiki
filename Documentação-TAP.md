@@ -18,6 +18,7 @@ _Esse projeto está sendo desenvolvido para ser utilizado de forma efetiva e ass
 * _Diminuição de Preocupação para construção de um Portifólio do zero (90%)_
 * _Conclusão dos Prazos de forma assertiva (80%)_
 
+---
 
 ## Descrição de Projeto e necessidades
 ### Necessidades
@@ -26,7 +27,7 @@ _Esse projeto está sendo desenvolvido para ser utilizado de forma efetiva e ass
 * _O Projeto deve ser assertivo e trazer resultados benéficos com resultados de 5% de melhora em entrevistas_;
 
 ### Descrição
-_A Aplicação tem como objetivo auxiliar a minha participação/integração dentro do mercado de trabalho._
+*_A Aplicação tem como objetivo auxiliar a minha participação/integração dentro do mercado de trabalho. Me auxiliando em_*
 
 ### Produto
 
@@ -40,10 +41,11 @@ _Yuri Komuta_
 
 ### Stakeholders
 * _PO/Desenvolvedor: Guilherme Viana de Souza_ - **Influência:** _Alta_
-*
-
+* _Patrocinador: Yuri_ - **Influência:** _Alta_
+*_Mercado de trabalho: Empregadores_* - **Influência:** _Alta_
 
 ### Premissas
+*__*
 
 ### Restrições
 * _Prazo: 12 Horas_
