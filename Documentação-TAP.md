@@ -80,4 +80,4 @@ _Yuri Komuta_
 |Desenvolvedor Junior|1|20R$|120R$|
 
 **Reserva de contingência:**
-- *10%* = *40*
+- *35%* = *40*
